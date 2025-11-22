@@ -5,14 +5,9 @@ Panduan ini akan membantu Anda untuk mengunduh, menginstal, dan menjalankan NS2 
 ## 1. Download File
 
 Silakan unduh file-file berikut yang dibutuhkan:
-
-1.  **NS2 Docker Image (Pilih salah satu saja)**
-    *   Link: [Download ns2-ubuntu-2.35.tar.gz](https://e.pcloud.link/publink/show?code=XZJz4AZzeFUqqr7CnB82gYHtvpcsJ0EwbJX)			
-    *   																		Link: [Download ns2-docker-package.tar.gz](https://e.pcloud.link/publink/show?code=XZkz4AZaNvEi5bggW5mKpj917EyL8NLew7V)
-    *   *Isi: File image sistem operasi Ubuntu yang sudah berisi NS2.*
-
+- Link: [Download ns2-ubuntu-2.35.tar.gz](https://e.pcloud.link/publink/show?code=XZJz4AZzeFUqqr7CnB82gYHtvpcsJ0EwbJX)			
+- Link: [Download ns2-docker-package.tar.gz](https://e.pcloud.link/publink/show?code=XZkz4AZaNvEi5bggW5mKpj917EyL8NLew7V)
 > **Catatan:** Simpan file tersebut dalam satu folder yang sama di komputer Anda.
-
 ## 2. Instalasi Docker
 
 Sebelum menjalankan simulator, Anda perlu menginstal Docker Desktop atau Docker Engine.
